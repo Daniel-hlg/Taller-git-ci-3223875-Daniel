@@ -4,7 +4,6 @@ function suma(a, b) {
 
 console.log('App lista');
 
-// SOLO ejecutar este código si existe "document" (o sea, en el navegador)
 if (typeof document !== 'undefined') {
   function agregarItem(texto) {
     const lista = document.getElementById('lista');
